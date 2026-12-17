@@ -130,8 +130,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding",
       "lastSolvedAt": "2026-12-17T15:56:09.820Z"
+    },
+    "Q0.22": {
+      "questionId": "Q0.22",
+      "title": "Print Float in Scientific Notation",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.22-print-float-in-scientific-notation",
+      "lastSolvedAt": "2026-12-17T15:56:29.654Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:56:09.820Z"
+  "lastSynced": "2026-12-17T15:56:29.654Z"
 }
