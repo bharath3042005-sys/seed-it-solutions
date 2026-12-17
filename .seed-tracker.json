@@ -14,9 +14,9 @@
       "folderPath": "Problems/Level-1/Math/Q0.1-print-formatted-welcome-message",
       "lastSolvedAt": "2026-12-16T10:40:42.190Z"
     },
-    "Q0.14": {
-      "questionId": "Q0.14",
-      "title": "ASCII Code to Character",
+    "Q0.9": {
+      "questionId": "Q0.9",
+      "title": "Print Integer with Explicit Sign",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -24,10 +24,23 @@
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
-      "lastSolvedAt": "2026-12-17T15:54:19.196Z"
+      "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
+      "lastSolvedAt": "2026-12-17T15:54:17.911Z"
+    },
+    "Q0.15": {
+      "questionId": "Q0.15",
+      "title": "Float to Integer Truncation",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.15-float-to-integer-truncation",
+      "lastSolvedAt": "2026-12-17T15:54:20.946Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:54:19.196Z"
+  "lastSynced": "2026-12-17T15:54:20.946Z"
 }
