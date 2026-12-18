@@ -247,8 +247,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.43-student-pass-or-fail-status",
       "lastSolvedAt": "2026-12-18T17:10:58.146Z"
+    },
+    "Q0.4": {
+      "questionId": "Q0.4",
+      "title": "Print Literal Backslash",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.4-print-literal-backslash",
+      "lastSolvedAt": "2026-12-18T17:15:08.631Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T17:10:58.146Z"
+  "lastSynced": "2026-12-18T17:15:08.631Z"
 }
