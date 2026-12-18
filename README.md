@@ -14,8 +14,8 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 | 2026-12-17 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.3-print-percent-symbols) |
-| 2026-12-17 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 | 2026-12-17 | [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) |
 | 2026-12-17 | [Q0.21 - Format Two Numbers with Width Padding](./Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding) |
 | 2026-12-17 | [Q0.17 - Octal or Hexadecimal to Decimal](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) |
